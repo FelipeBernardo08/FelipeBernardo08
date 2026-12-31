@@ -41,8 +41,13 @@
     "profissao": "Desenvolvedor Web Full Stack",
     "experiencia_profissional": [
       {
+        "cargo": "Desenvolvedor Backend Pleno - Skedway",
+        "periodo": "10/2025 - Atualmente",
+        "contrato": "PJ - Integral"
+      },
+      {
         "cargo": "Desenvolvedor Backend Júnior 3 - Irroba E-commerce",
-        "periodo": "11/2024 - Atualmente",
+        "periodo": "11/2024 - 10/2025",
         "contrato": "CLT - Integral"
       },
       {
